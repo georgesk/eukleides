@@ -148,7 +148,7 @@ void check_data_file(void)
 #ifdef __win__
 char* readline(char* msg)
 {
-    char c;
+    int c;
 
     printf(msg);
     start_buffer();
@@ -178,7 +178,7 @@ void input_num(void)
 void input_str(void)
 {
     char* s = NULL;
-    char c;
+    int c;
 
     check_data_file();
 
